@@ -1,0 +1,169 @@
+---
+const year = new Date().getFullYear();
+
+const disclosureLinks = [
+  { href: "/disclosures/pillar-3", label: "Pillar 3 Disclosure" },
+  { href: "/disclosures/remuneration", label: "Remuneration Policy" },
+  { href: "/disclosures/stewardship-code", label: "Stewardship Code" },
+  { href: "/disclosures/privacy-notice", label: "Privacy Notice" },
+  { href: "/disclosures/modern-slavery", label: "Modern Slavery Statement" },
+];
+---
+
+<footer class="footer">
+  <div class="footer-inner container">
+    <div class="footer-grid">
+      <div class="footer-col">
+        <div class="footer-logo">
+          <span class="logo-mark">H</span>
+          <span class="logo-text">Hengistbury Investment Partners</span>
+        </div>
+        <p class="footer-address">
+          First Floor, 34 Brook Street<br />
+          London W1K 5DN<br />
+          United Kingdom
+        </p>
+        <p class="footer-contact-line">
+          Tel: <a href="tel:+442075294646">+44 20 7529 4646</a><br />
+          <a href="mailto:info@hengistburypartners.com">info@hengistburypartners.com</a>
+        </p>
+      </div>
+
+      <div class="footer-col">
+        <h4 class="footer-heading">Navigation</h4>
+        <ul>
+          <li><a href="/">Home</a></li>
+          <li><a href="/about">About</a></li>
+          <li><a href="/contact">Contact</a></li>
+          <li><a href="/portal/login">Investor Login</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4 class="footer-heading">Disclosures</h4>
+        <ul>
+          {disclosureLinks.map(({ href, label }) => (
+            <li><a href={href}>{label}</a></li>
+          ))}
+        </ul>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <p class="fca-statement">
+        Hengistbury Investment Partners LLP is authorised and regulated by the
+        Financial Conduct Authority (FCA). Partnership No: OC365747.
+      </p>
+      <p class="copyright">
+        &copy; {year} Hengistbury Investment Partners LLP. All rights reserved.
+      </p>
+    </div>
+  </div>
+</footer>
+
+<style>
+  .footer {
+    background: var(--color-navy);
+    color: var(--color-grey-300);
+    padding: var(--space-3xl) 0 var(--space-xl);
+    margin-top: auto;
+  }
+
+  .footer-grid {
+    display: grid;
+    grid-template-columns: 2fr 1fr 1fr;
+    gap: var(--space-3xl);
+    margin-bottom: var(--space-3xl);
+  }
+
+  .footer-logo {
+    display: flex;
+    align-items: center;
+    gap: var(--space-sm);
+    margin-bottom: var(--space-lg);
+  }
+
+  .footer-logo .logo-mark {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 32px;
+    height: 32px;
+    background: var(--color-gold);
+    color: var(--color-navy);
+    font-family: var(--font-heading);
+    font-size: 1.125rem;
+    font-weight: 600;
+    border-radius: var(--radius-sm);
+    flex-shrink: 0;
+  }
+
+  .footer-logo .logo-text {
+    font-family: var(--font-heading);
+    font-size: 1.125rem;
+    color: var(--color-white);
+    font-weight: 500;
+  }
+
+  .footer-address {
+    font-size: 0.875rem;
+    line-height: 1.7;
+    margin-bottom: var(--space-md);
+  }
+
+  .footer-contact-line {
+    font-size: 0.875rem;
+    line-height: 1.7;
+  }
+
+  .footer-contact-line a {
+    color: var(--color-gold);
+  }
+
+  .footer-heading {
+    color: var(--color-white);
+    font-size: 1rem;
+    margin-bottom: var(--space-md);
+  }
+
+  .footer-col ul {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-sm);
+  }
+
+  .footer-col ul a {
+    color: var(--color-grey-300);
+    font-size: 0.875rem;
+    transition: color var(--transition-fast);
+  }
+
+  .footer-col ul a:hover {
+    color: var(--color-gold);
+  }
+
+  .footer-bottom {
+    border-top: 1px solid var(--color-navy-light);
+    padding-top: var(--space-xl);
+    text-align: center;
+  }
+
+  .fca-statement {
+    font-size: 0.8125rem;
+    line-height: 1.6;
+    margin-bottom: var(--space-sm);
+    color: var(--color-grey-600);
+  }
+
+  .copyright {
+    font-size: 0.8125rem;
+    color: var(--color-grey-600);
+  }
+
+  @media (max-width: 768px) {
+    .footer-grid {
+      grid-template-columns: 1fr;
+      gap: var(--space-xl);
+    }
+  }
+</style>

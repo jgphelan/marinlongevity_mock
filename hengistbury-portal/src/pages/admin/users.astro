@@ -1,0 +1,8 @@
+---
+import DashboardLayout from "../../layouts/DashboardLayout.astro";
+import UserManager from "../../components/admin/UserManager.tsx";
+---
+
+<DashboardLayout title="User Management" role="admin">
+  <UserManager client:load />
+</DashboardLayout>

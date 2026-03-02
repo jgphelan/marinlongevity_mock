@@ -1,0 +1,8 @@
+---
+import DashboardLayout from "../../layouts/DashboardLayout.astro";
+import NewsFeed from "../../components/portal/NewsFeed.tsx";
+---
+
+<DashboardLayout title="News" role="investor">
+  <NewsFeed client:load />
+</DashboardLayout>

@@ -1,0 +1,243 @@
+---
+import BaseLayout from "../layouts/BaseLayout.astro";
+---
+
+<BaseLayout title="Home">
+  <!-- Hero -->
+  <section class="hero">
+    <div class="hero-inner container">
+      <span class="hero-pre">Hengistbury Investment Partners LLP</span>
+      <h1 class="hero-title">Alternative Investment Management</h1>
+      <p class="hero-sub">
+        A London-based investment partnership delivering disciplined,
+        research-driven strategies for institutional and qualified investors.
+      </p>
+      <a href="/contact" class="btn btn-primary">Get in Touch</a>
+    </div>
+  </section>
+
+  <!-- Info strip -->
+  <section class="info-strip">
+    <div class="info-strip-inner container">
+      <div class="info-item">
+        <span class="info-label">Regulated</span>
+        <span class="info-value">FCA Authorised</span>
+      </div>
+      <div class="info-divider"></div>
+      <div class="info-item">
+        <span class="info-label">Location</span>
+        <span class="info-value">Mayfair, London</span>
+      </div>
+      <div class="info-divider"></div>
+      <div class="info-item">
+        <span class="info-label">Access</span>
+        <span class="info-value">Investor Portal</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- About teaser -->
+  <section class="section">
+    <div class="container">
+      <div class="two-col">
+        <div>
+          <h2>A Disciplined Approach</h2>
+          <p>
+            Founded in 2011, Hengistbury Investment Partners specialises in
+            alternative investment management. Our rigorous, research-led
+            process is designed to identify and capture opportunities across
+            global markets while carefully managing risk.
+          </p>
+          <p>
+            We serve a select group of institutional investors and qualified
+            individuals who value transparency, discipline, and long-term
+            partnership.
+          </p>
+          <a href="/about" class="btn btn-secondary">Learn More About Us</a>
+        </div>
+        <div class="feature-card card">
+          <h3>Investor Portal</h3>
+          <p>
+            Existing investors can access quarterly letters, news updates, and
+            fund documentation through our secure online portal.
+          </p>
+          <a href="/portal/login" class="btn btn-navy">Access Portal</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="cta-section">
+    <div class="container cta-inner">
+      <h2>Interested in Learning More?</h2>
+      <p>
+        We welcome enquiries from prospective investors and professional
+        intermediaries. Please note that our funds are available only to
+        qualifying investors.
+      </p>
+      <a href="/contact" class="btn btn-primary">Contact Us</a>
+    </div>
+  </section>
+</BaseLayout>
+
+<style>
+  /* Hero */
+  .hero {
+    background: var(--color-navy);
+    padding: var(--space-4xl) 0;
+    text-align: center;
+    color: var(--color-white);
+  }
+
+  .hero-inner {
+    max-width: 720px;
+  }
+
+  .hero-pre {
+    display: block;
+    font-size: 0.875rem;
+    font-weight: 500;
+    text-transform: uppercase;
+    letter-spacing: 0.12em;
+    color: var(--color-gold);
+    margin-bottom: var(--space-md);
+  }
+
+  .hero-title {
+    font-size: 3.25rem;
+    color: var(--color-white);
+    margin-bottom: var(--space-lg);
+    line-height: 1.15;
+  }
+
+  .hero-sub {
+    font-size: 1.125rem;
+    color: var(--color-grey-300);
+    margin-bottom: var(--space-xl);
+    line-height: 1.7;
+  }
+
+  /* Info strip */
+  .info-strip {
+    background: var(--color-off-white);
+    border-bottom: 1px solid var(--color-grey-200);
+    padding: var(--space-xl) 0;
+  }
+
+  .info-strip-inner {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: var(--space-2xl);
+  }
+
+  .info-item {
+    text-align: center;
+  }
+
+  .info-label {
+    display: block;
+    font-size: 0.75rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.1em;
+    color: var(--color-grey-600);
+    margin-bottom: var(--space-xs);
+  }
+
+  .info-value {
+    font-family: var(--font-heading);
+    font-size: 1.125rem;
+    color: var(--color-navy);
+    font-weight: 500;
+  }
+
+  .info-divider {
+    width: 1px;
+    height: 40px;
+    background: var(--color-grey-200);
+  }
+
+  /* Two-col section */
+  .section {
+    padding: var(--space-4xl) 0;
+  }
+
+  .two-col {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: var(--space-3xl);
+    align-items: start;
+  }
+
+  .two-col h2 {
+    margin-bottom: var(--space-lg);
+  }
+
+  .two-col p {
+    color: var(--color-grey-800);
+    line-height: 1.7;
+  }
+
+  .two-col .btn {
+    margin-top: var(--space-lg);
+  }
+
+  .feature-card {
+    background: var(--color-off-white);
+    text-align: center;
+    padding: var(--space-2xl);
+  }
+
+  .feature-card h3 {
+    margin-bottom: var(--space-md);
+  }
+
+  .feature-card p {
+    color: var(--color-grey-600);
+    margin-bottom: var(--space-lg);
+  }
+
+  /* CTA */
+  .cta-section {
+    background: var(--color-navy);
+    padding: var(--space-3xl) 0;
+    text-align: center;
+    color: var(--color-white);
+  }
+
+  .cta-inner {
+    max-width: 600px;
+  }
+
+  .cta-inner h2 {
+    color: var(--color-white);
+    margin-bottom: var(--space-md);
+  }
+
+  .cta-inner p {
+    color: var(--color-grey-300);
+    margin-bottom: var(--space-xl);
+  }
+
+  @media (max-width: 768px) {
+    .hero-title {
+      font-size: 2.25rem;
+    }
+
+    .info-strip-inner {
+      flex-direction: column;
+      gap: var(--space-md);
+    }
+
+    .info-divider {
+      width: 60px;
+      height: 1px;
+    }
+
+    .two-col {
+      grid-template-columns: 1fr;
+    }
+  }
+</style>

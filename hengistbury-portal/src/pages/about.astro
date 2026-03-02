@@ -1,0 +1,182 @@
+---
+import BaseLayout from "../layouts/BaseLayout.astro";
+---
+
+<BaseLayout title="About" description="About Hengistbury Investment Partners LLP — alternative investment management since 2011.">
+  <section class="page-header">
+    <div class="container">
+      <h1>About the Firm</h1>
+      <p class="page-subtitle">
+        Alternative investment management, grounded in research and discipline.
+      </p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container about-grid">
+      <div class="about-content">
+        <h2>Our History</h2>
+        <p>
+          Hengistbury Investment Partners LLP was founded in 2011 as a
+          London-based investment partnership specialising in alternative
+          investment management. The firm is authorised and regulated by the
+          Financial Conduct Authority (FCA).
+        </p>
+        <p>
+          We pursue a disciplined, research-driven investment approach across
+          global markets. Our strategies are designed to generate attractive
+          risk-adjusted returns for institutional investors and qualified
+          individuals.
+        </p>
+
+        <h2>Investment Philosophy</h2>
+        <p>
+          Our approach combines fundamental analysis with rigorous risk
+          management. We believe that deep, independent research — applied with
+          patience and conviction — is the foundation of sustainable
+          performance.
+        </p>
+        <p>
+          We operate with a long-term orientation and maintain a close alignment
+          of interests with our investors. Transparency, intellectual honesty,
+          and capital preservation are central to everything we do.
+        </p>
+
+        <h2>Regulation &amp; Governance</h2>
+        <p>
+          The firm is authorised and regulated by the Financial Conduct Authority.
+          We adhere to the highest standards of governance, risk management,
+          and regulatory compliance. Our regulatory disclosures are available on
+          our <a href="/disclosures">Disclosures</a> page.
+        </p>
+      </div>
+
+      <aside class="firm-card card">
+        <h3>Firm Details</h3>
+        <dl class="firm-details">
+          <div class="detail-row">
+            <dt>Registered Name</dt>
+            <dd>Hengistbury Investment Partners LLP</dd>
+          </div>
+          <div class="detail-row">
+            <dt>Founded</dt>
+            <dd>2011</dd>
+          </div>
+          <div class="detail-row">
+            <dt>Partnership No</dt>
+            <dd>OC365747</dd>
+          </div>
+          <div class="detail-row">
+            <dt>Regulator</dt>
+            <dd>Financial Conduct Authority</dd>
+          </div>
+          <div class="detail-row">
+            <dt>Address</dt>
+            <dd>
+              First Floor, 34 Brook Street<br />
+              London W1K 5DN<br />
+              United Kingdom
+            </dd>
+          </div>
+          <div class="detail-row">
+            <dt>Telephone</dt>
+            <dd><a href="tel:+442075294646">+44 20 7529 4646</a></dd>
+          </div>
+          <div class="detail-row">
+            <dt>Email</dt>
+            <dd><a href="mailto:info@hengistburypartners.com">info@hengistburypartners.com</a></dd>
+          </div>
+        </dl>
+      </aside>
+    </div>
+  </section>
+</BaseLayout>
+
+<style>
+  .page-header {
+    background: var(--color-navy);
+    padding: var(--space-3xl) 0;
+    color: var(--color-white);
+  }
+
+  .page-header h1 {
+    color: var(--color-white);
+    margin-bottom: var(--space-sm);
+  }
+
+  .page-subtitle {
+    color: var(--color-grey-300);
+    font-size: 1.125rem;
+  }
+
+  .section {
+    padding: var(--space-4xl) 0;
+  }
+
+  .about-grid {
+    display: grid;
+    grid-template-columns: 1fr 380px;
+    gap: var(--space-3xl);
+    align-items: start;
+  }
+
+  .about-content h2 {
+    margin-top: var(--space-2xl);
+    margin-bottom: var(--space-md);
+  }
+
+  .about-content h2:first-child {
+    margin-top: 0;
+  }
+
+  .about-content p {
+    color: var(--color-grey-800);
+    line-height: 1.7;
+  }
+
+  .firm-card {
+    position: sticky;
+    top: calc(var(--nav-height) + var(--space-xl));
+    background: var(--color-off-white);
+  }
+
+  .firm-card h3 {
+    margin-bottom: var(--space-lg);
+    padding-bottom: var(--space-md);
+    border-bottom: 2px solid var(--color-gold);
+  }
+
+  .firm-details {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-md);
+  }
+
+  .detail-row dt {
+    font-size: 0.75rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    color: var(--color-grey-600);
+    margin-bottom: var(--space-xs);
+  }
+
+  .detail-row dd {
+    font-size: 0.9375rem;
+    line-height: 1.5;
+  }
+
+  .detail-row dd a {
+    color: var(--color-gold-dark);
+  }
+
+  @media (max-width: 768px) {
+    .about-grid {
+      grid-template-columns: 1fr;
+    }
+
+    .firm-card {
+      position: static;
+    }
+  }
+</style>
